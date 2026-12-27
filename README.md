@@ -6,7 +6,7 @@
 
 One sock on, kettle screaming, I tell myself I'll answer that message at lunch and be in bed by ten, like either has ever happened on a Tuesday.
 
-A single-sentence entry for make.fun's "One Sentence: The Lie You Tell Yourself Every Morning" bounty. The program writes that one line to `entry.txt` in the output directory (`MAKEFUN_OUTPUT_DIR`, default `/output`).
+This is a single-sentence entry for make.fun's "One Sentence: The Lie You Tell Yourself Every Morning" bounty — no explanation, no second sentence. Running the program writes exactly that one line, and nothing else, to `entry.txt` in the output directory named by `MAKEFUN_OUTPUT_DIR` (default `/output`), so it works from any working directory.
 
 ## Run it
 
